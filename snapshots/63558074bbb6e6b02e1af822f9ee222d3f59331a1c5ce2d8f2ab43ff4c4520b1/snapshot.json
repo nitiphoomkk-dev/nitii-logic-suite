@@ -1,0 +1,21 @@
+{
+  "bodyBytes": 19404798,
+  "capturedAtUtc": "2026-11-29T21:12:08.615651+00:00",
+  "collections": {
+    "develop": 92,
+    "solution": 480
+  },
+  "contentPolicy": "Exact Wiki Markdown; classify approval/proposal/conflict per passage.",
+  "documentCount": 572,
+  "inventorySha256": "1960e3dcf6467230c3ab56e980151487c4f1fac799181228cdf79c3a635aba6a",
+  "mediaPolicy": "References preserved; attachment binaries and visual semantics not verified.",
+  "readWindowUtc": {
+    "first": "2026-11-29T21:11:20.856841+00:00",
+    "last": "2026-11-29T21:12:08.615671+00:00"
+  },
+  "removals": [],
+  "schemaVersion": "nitii-wiki-snapshot.v1",
+  "scope": "Published accessible Solution and Develop only; external links not followed.",
+  "snapshotId": "63558074bbb6e6b02e1af822f9ee222d3f59331a1c5ce2d8f2ab43ff4c4520b1",
+  "sourceCorpusSha256": "fe712bb0fe2fbb529a478ca64022ba64e8e4dc153d63f1152395843b5d3bafbe"
+}
