@@ -1,0 +1,36 @@
+{
+  "bodyBytes": 24864001,
+  "capturedAtUtc": "2026-12-16T21:35:07.368315+00:00",
+  "collections": {
+    "develop": 107,
+    "solution": 532
+  },
+  "contentPolicy": "Exact Wiki Markdown; classify approval/proposal/conflict per passage.",
+  "documentCount": 639,
+  "inventorySha256": "f70a97ad112f33a227eb63f3bf21fde6ec8ffe16a47c6c807a55229aa8ebfc9a",
+  "mediaPolicy": "References preserved; attachment binaries and visual semantics not verified.",
+  "readWindowUtc": {
+    "first": "2026-12-16T21:33:48.725077+00:00",
+    "last": "2026-12-16T21:35:07.368337+00:00"
+  },
+  "removals": [
+    {
+      "archivedAt": null,
+      "confirmedAtUtc": "2026-12-16T21:34:15.819563+00:00",
+      "deletedAt": "2026-12-16T09:22:40.750Z",
+      "id": "7c9f0d50-192a-4807-aa08-427265bdba29",
+      "publishedAt": "2026-12-16T05:48:12.560Z"
+    },
+    {
+      "archivedAt": null,
+      "confirmedAtUtc": "2026-12-16T21:34:16.516414+00:00",
+      "deletedAt": "2026-12-16T09:22:11.800Z",
+      "id": "e350b82b-c99c-4155-b9ad-bc84a10bd0da",
+      "publishedAt": "2026-12-15T07:45:29.241Z"
+    }
+  ],
+  "schemaVersion": "nitii-wiki-snapshot.v1",
+  "scope": "Published accessible Solution and Develop only; external links not followed.",
+  "snapshotId": "d8edc11fc974fd670b52c3830b8c355279d33a499a63aff63fdeb3f7f3b0d33f",
+  "sourceCorpusSha256": "4825182e0e7de26c132899c2fb64abdb64d9c7e65731b32a2606de94eef02820"
+}
