@@ -1,11 +1,11 @@
 {
-  "archivePath": "snapshots/f47e276da7dfc02b6ae5dd2c0c40f33c83ef9ed72ae98047cfd088cbcb15221e/knowledge.zip",
-  "archiveSha256": "cb9804ecc62afcf7530fbd8b81597ec00fc6ea4912c82b21815ba7f3710e0804",
-  "checkedAtUtc": "2026-12-15T10:40:00.201264+00:00",
-  "documentCount": 639,
-  "manifestPath": "snapshots/f47e276da7dfc02b6ae5dd2c0c40f33c83ef9ed72ae98047cfd088cbcb15221e/manifest.json",
-  "manifestSha256": "babed4f6b7f630c08ffe83af5e2601db1f49abf81aad706ade5368accea27852",
+  "archivePath": "snapshots/fd805fcfb36bcb4509a0881ac0f873c50aa3a13481b840179e3c83c1c498dacf/knowledge.zip",
+  "archiveSha256": "6054cd3eb90c8e82c91d5bfb061e57518f8ad28a87d845ecaf10ac89cd7a247d",
+  "checkedAtUtc": "2026-12-16T06:23:59.289012+00:00",
+  "documentCount": 641,
+  "manifestPath": "snapshots/fd805fcfb36bcb4509a0881ac0f873c50aa3a13481b840179e3c83c1c498dacf/manifest.json",
+  "manifestSha256": "4dcc0f55f5df1e9c91f81b7632fc5c5982a0be3b91dd6ee428c9428c0d805eab",
   "schemaVersion": "nitii-feed.v1",
-  "snapshotId": "f47e276da7dfc02b6ae5dd2c0c40f33c83ef9ed72ae98047cfd088cbcb15221e",
-  "syncedAtUtc": "2026-12-15T10:39:57.871566+00:00"
+  "snapshotId": "fd805fcfb36bcb4509a0881ac0f873c50aa3a13481b840179e3c83c1c498dacf",
+  "syncedAtUtc": "2026-12-16T06:23:57.239188+00:00"
 }
